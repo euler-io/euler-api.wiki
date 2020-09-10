@@ -1,7 +1,7 @@
 Providing a Custom Config File
 ------------------------------
 
-Euler API uses [lightbend's config](https://github.com/lightbend/config) as configuration library. You can change the reference configuration by providing a [different config source](https://github.com/lightbend/config#using-the-library) as in the example below:
+Euler HTTP API uses [lightbend's config](https://github.com/lightbend/config) as configuration library. You can change the reference configuration by providing a [different config source](https://github.com/lightbend/config#using-the-library) as in the example below:
 ```
 java -jar euler-api.jar -Dconfig.file=/path/to/your-source.conf"
 ```
