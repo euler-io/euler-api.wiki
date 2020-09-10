@@ -8,6 +8,8 @@ java -jar euler-api.jar -Dconfig.file=/path/to/your-source.conf"
 
 You can easily check the reference configuration at this [file](https://github.com/euler-io/euler-api/blob/master/http-api/src/main/resources/reference.conf).
 
+For the opendistro implementation configuration you can check this [[page|Opendistro-Configuration]].
+
 Interface and Port
 ------------------
 ```
