@@ -1,4 +1,4 @@
-Running as a jar
+Running from a jar
 ----------------
 
 The API uses Spring Boot and Swagger to provide HTTP API interface so it is possible to run directly from the [released jar](https://repo1.maven.org/maven2/com/github/euler-io/opendistro-impl/):
@@ -11,7 +11,7 @@ Using the default development configuration the swagger ui should be running at 
 The configuration details can be found [[here|Configuration]].
 
 
-Running as a docker image
+Running from a docker image
 -------------------------
 
 
